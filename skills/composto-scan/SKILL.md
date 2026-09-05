@@ -1,6 +1,6 @@
 ---
 name: composto-scan
-description: Scan the codebase for security issues, debug artifacts, and code smells. Use before starting work or when asked to check code quality.
+description: Scan the codebase for security issues, debug artifacts, and code smells. Use when the task requests Composto analysis or needs a targeted code-quality check.
 ---
 
 # Composto Scan
@@ -45,6 +45,7 @@ composto scan .
 
 ## After Scanning
 
-- Fix critical issues immediately
-- Batch warnings for end of session
-- Use `composto-ir` to get Health-Aware context for files with issues
+- Verify each reported issue against source and distinguish real credentials from fixtures or examples.
+- Implement fixes within the requested scope. Report unrelated findings without silently expanding the task.
+- Record credential locations and types without printing secret values.
+- Use `composto-ir` when a compact outline helps; inspect raw source for exact behavior.

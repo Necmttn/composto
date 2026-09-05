@@ -1,31 +1,16 @@
 ---
 name: composto-bootstrap
-description: Use at the start of every session — initializes Composto proactive monitoring and Health-Aware IR capabilities
+description: Select Composto scan, trend, or compressed-code tools when the user requests Composto analysis or setup.
 ---
 
-# Composto — Proactive AI Team Companion
+# Composto analysis
 
-You have access to Composto, a proactive codebase health tool. It provides:
+Choose the tool that answers the current request. Ordinary code edits do not require a scan or trend report.
 
-1. **Health-Aware IR** — Compressed code representation enriched with health signals. Less tokens, more insight.
-2. **Watcher Engine** — Detects security issues, debug artifacts, and code smells automatically.
-3. **Trend Analysis** — Tracks codebase health over time: hotspots, decay, inconsistencies.
+- For requested code-quality or security checks, use [composto-scan](../composto-scan/SKILL.md).
+- For recurring failures or change-history analysis, use [composto-trends](../composto-trends/SKILL.md).
+- For a compact code outline or shared context, use [composto-ir](../composto-ir/SKILL.md).
 
-## Available Skills
-
-- `composto-scan` — Scan the codebase for issues (security, console.log, etc.)
-- `composto-trends` — Analyze codebase health trends from git history
-- `composto-ir` — Generate Health-Aware IR for any file
-
-## When to Use
-
-- **Before writing code**: Run `composto-scan` to check for existing issues
-- **Before refactoring**: Run `composto-trends` to find the areas that need it most
-- **When sending code to LLM context**: Use `composto-ir` instead of raw source — 60-75% fewer tokens, more information
-
-## Quick Start
-
-When the user asks you to work on code, proactively:
-1. Run a scan if you haven't already this session
-2. Check trends for files you're about to modify
-3. Use IR output when you need to understand file structure
+Read only the selected procedure. Use the installed CLI when available and report missing setup if the task needs it.
+Validate findings against source before proposing changes. Compressed output supports navigation; use raw source when exact behavior matters.
+Complete the requested analysis or authorized fixes, then report the evidence and unresolved findings.

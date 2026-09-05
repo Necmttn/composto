@@ -1,6 +1,6 @@
 ---
 name: composto-trends
-description: Analyze codebase health trends — find hotspots, decay signals, and inconsistencies. Use before refactoring or when investigating recurring bugs.
+description: Analyze codebase health trends — find hotspots, decay signals, and inconsistencies. Use when prioritizing refactoring from change history or investigating recurring bugs.
 ---
 
 # Composto Trends
@@ -20,7 +20,7 @@ Files that change too often with too many bug fixes:
 ```
 src/auth/session.ts — 12 changes, 67% fixes, 3 authors
 ```
-This means: this file is a problem area. It keeps breaking and different people keep patching it differently.
+This identifies a candidate for inspection. Churn and author counts alone do not prove defects or inconsistent implementation.
 
 ### Decay Signals
 Areas where churn is accelerating — more changes happening in recent time than before:

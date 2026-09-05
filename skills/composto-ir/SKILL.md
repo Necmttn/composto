@@ -1,6 +1,6 @@
 ---
 name: composto-ir
-description: Generate Health-Aware IR for any file — compressed code representation with health signals. Use when you need to understand or share file context with minimal tokens.
+description: Generate Health-Aware IR for any file — compressed code representation with health signals. Use when the task needs a compact Composto code outline or health-annotated context.
 ---
 
 # Composto IR — Health-Aware Intermediate Representation
